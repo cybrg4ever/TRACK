@@ -1,0 +1,18 @@
+{
+  "name": "TRACK",
+  "short_name": "TRACK",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4efe2",
+  "theme_color": "#103c32",
+  "icons": [
+    {
+      "src": "track-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
